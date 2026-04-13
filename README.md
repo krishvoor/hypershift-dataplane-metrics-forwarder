@@ -34,3 +34,4 @@ To validate the package run this command in the project's root:
 $ kubectl package validate ./package
 ```
 If you alter the source templates, either manually update the fixtures to satisfy our expectations - or delete the `.test-fixtures` directory, and the next kubectl package validate call will regenerate the directory, allowing you to review changes in git.
+
